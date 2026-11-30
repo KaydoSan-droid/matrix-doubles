@@ -1,0 +1,17 @@
+{
+  "name": "matrix-doubles",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №3: тестові дублі (Fake, Stub, Mock) для Matrix та розв'язувача СЛАР на Mocha, Chai, Sinon, Sinon-Chai",
+  "main": "src/linear-solver.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": ["mocha", "chai", "sinon", "sinon-chai", "test-doubles", "matrix"],
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2",
+    "sinon": "^16.1.3",
+    "sinon-chai": "^3.7.0"
+  }
+}
